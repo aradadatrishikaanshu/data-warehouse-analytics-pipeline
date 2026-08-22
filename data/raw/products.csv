@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price
+P001,Data Platform,Software,1200.00
+P002,Analytics Suite,Software,900.00
+P003,Cloud Storage,Cloud,450.00
+P004,ETL Connector,Software,650.00
+P005,Data Quality,Software,500.00

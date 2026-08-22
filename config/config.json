@@ -1,0 +1,6 @@
+{
+  "project": "data-warehouse-analytics-pipeline",
+  "warehouse_targets": ["snowflake", "amazon_redshift"],
+  "load_strategy": "ELT-ready",
+  "model": "star_schema"
+}

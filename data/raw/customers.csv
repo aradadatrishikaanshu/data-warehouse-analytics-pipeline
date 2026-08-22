@@ -1,0 +1,7 @@
+customer_id,customer_name,segment,state
+C001,Acme Health,Enterprise,TN
+C002,Blue River,SMB,TX
+C003,Northstar Labs,Enterprise,CA
+C004,Green Valley,SMB,NY
+C005,Summit Retail,Mid-Market,FL
+C006,Pioneer Foods,Mid-Market,GA
